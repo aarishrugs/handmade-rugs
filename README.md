@@ -1,2 +1,32 @@
 # handmade-rugs
-Discover our world of beautiful handmade rugs, artistic designs and custom creations. Bringing timeless craftsmanship, unique patterns and elegance to homes worldwide. Free Worldwide Shipping | Custom Rugs Available.
+Welcome to Aarish Rugs!
+
+Discover premium handmade wool rugs crafted with quality, creativity and traditional craftsmanship.
+
+Our Collection
+
+Handmade Wool Rugs
+
+Hand Tufted Rugs
+
+Hand Knotted Rugs
+
+Modern Area Rugs
+
+Custom Rugs
+
+Why Choose Aarish Rugs?
+
+Premium Quality Wool
+
+Custom Size, Design & Colour
+
+Worldwide Free Shipping
+
+Handmade Craftsmanship
+
+Visit Our Website
+
+Explore Aarish Rugs
+
+Website: https://aarishrugs.com/
